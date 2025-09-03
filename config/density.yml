@@ -1,0 +1,11 @@
+aggr: sum
+batch_size: 1
+conv_layer: 2
+dropout: 0
+hidden_dim: 8
+lr: 0.0069
+pool: mean
+resi: 0.4
+z_ratio: 0.2
+aphla: 0.2
+k: 0.2
